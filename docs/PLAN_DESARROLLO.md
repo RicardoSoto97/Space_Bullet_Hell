@@ -339,7 +339,7 @@ El primer nivel con la nave inicial «es desafiante pero es pasable completament
 ### Cierre técnico de la 0.1.0
 
 - Versión `0.1.0` en `project.godot` (`application/config/version`); el menú principal la muestra abajo a la derecha.
-- `export_presets.cfg`: preset «Windows Desktop» → `builds/windows/BulletHellSurvivor.exe` (un solo .exe con el .pck dentro; sin `docs/` ni `tools/`). Faltan las plantillas de exportación de Godot 4.7.2 en este equipo (solo están las de 4.4.1).
+- `export_presets.cfg`: preset «Windows Desktop» → `builds/windows/BulletHellSurvivor.exe` (un solo .exe con el .pck dentro; sin `docs/` ni `tools/`). Plantillas de Godot 4.7.2 instaladas (solo las de Windows) el 02/12/2026; el .exe exportado arranca bien (menú y nivel).
 - Git: `https://github.com/RicardoSoto97/Space_Bullet_Hell`, ramas `main` y `v0.1.0`. No se creó una etiqueta `v0.1.0`, porque tendría el mismo nombre que la rama.
 - Pruebas sin pantalla: `Settings.input_name` ya no pide la distribución del teclado con `--headless` (daba «Not supported by this display server»).
 
